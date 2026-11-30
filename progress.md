@@ -8,4 +8,6 @@
 - Junior Penetration Tester path, 85% complete, up to the LLM pentesting room
 
 ## Python projects
-Seven beginner security tools (banner grabber, DNS lookup, HTTP status checker, IP tracker, port scanner, vulnerability checker, web header analyzer). They will be published in a separate repo and linked here once it is live.
+Seven beginner security tools: banner grabber, DNS lookup, HTTP status checker, IP tracker, port scanner, vulnerability checker, and web header analyzer.
+
+See the [python-projects](https://github.com/HMhaziq35/python-projects) repo.
