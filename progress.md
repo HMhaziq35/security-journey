@@ -14,6 +14,13 @@ See the [python-projects](https://github.com/HMhaziq35/python-projects) repo.
 
 ## Daily log
 
+## 2 December 2026
+- Completed the DevSecOps Basics room on TryHackMe
+- Practised reflected and stored XSS in DVWA
+- Found the hidden `/ftp` folder in OWASP Juice Shop (Confidential Document challenge) and opened `acquisitions.md`
+- Triggered an error page in OWASP Juice Shop's search with a single quote (Error Handling challenge)
+- Accessed a VNC service (port 5900) on Metasploitable using a weak password, found with a password scanner
+
 ## 1 December 2026
 - Completed the Blue Team Perspective room on TryHackMe
 - Practised weak session IDs in DVWA
