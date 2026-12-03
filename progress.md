@@ -14,6 +14,14 @@ See the [python-projects](https://github.com/HMhaziq35/python-projects) repo.
 
 ## Daily log
 
+## 3 December 2026
+- Completed the Python Core Concepts room on TryHackMe
+- DVWA: bypassed a Content Security Policy by loading a script from an allowed trusted domain (CSP Bypass)
+- DVWA: generated the required token in the browser console (JavaScript challenge)
+- OWASP Juice Shop: logged in as admin using a SQL injection in the login form (Login Admin)
+- OWASP Juice Shop: logged in as admin using a weak password (Password Strength)
+- Metasploitable: used the open Java RMI service on port 1099 to run code and get a session on the machine
+
 ## 2 December 2026
 - Completed the DevSecOps Basics room on TryHackMe
 - Practised reflected and stored XSS in DVWA
