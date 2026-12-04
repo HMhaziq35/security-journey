@@ -14,6 +14,14 @@ See the [python-projects](https://github.com/HMhaziq35/python-projects) repo.
 
 ## Daily log
 
+## 4 December 2026
+- Completed the Python Building Scripts room on TryHackMe
+- DVWA (medium): bypassed a command injection filter that blocked `;` by using `|` instead
+- DVWA (medium): brute-forced the admin password with Hydra; the login delay slowed the attack but did not stop it
+- OWASP Juice Shop: accessed the hidden admin section by typing its address (Admin Section challenge)
+- OWASP Juice Shop: viewed another user's basket by changing a basket ID (View Basket challenge)
+- Metasploitable: connected to an open NFS share and read its folders without logging in
+
 ## 3 December 2026
 - Completed the Python Core Concepts room on TryHackMe
 - DVWA: bypassed a Content Security Policy by loading a script from an allowed trusted domain (CSP Bypass)
